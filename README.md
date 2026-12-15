@@ -1,8 +1,8 @@
-# Seoulpixel
+# BlueBargainBox
 
 TimeLine full day<br>
-Start Date : 04/12/2026<br>
-End Date : 06/12/2026 (EOD)<br>
+Start Date : 16/12/2026<br>
+End Date : 17/12/2026 (EOD)<br>
 
 # Developer Team
 Developer Team:Vijay,Rahul,Dhiraj,Saakshi-C,Saakshi-K,Tirthak,Diksha<br>
@@ -17,13 +17,13 @@ QA - Parth/Shailesh<br>
 
 | Team Member | Assigned Pages / Responsibilities | Email Template |
 |---|---|---|
-| Vijay | Header, Footer, Login, Register, Reset, Forgot, All modal & Popup|
-| Rahul | HomePage, About Us, All modal & Popup |
-| Dhiraj | Product Detail, Product Service, All modal & Popup |
-| Tirthak | FAQ, Contact, Shop list, All modal & Popup |
-| Saakshi C | Cart, Checkout, Checkout Success/Failed, All modal & Popup |
-| Sakshi K | Dashboard, All modal & Popup |
-| Diksha | Cookie Policy, Error, All modal & Popup | Email Template 
+| Vijay | Header, Footer, Cookie Policy, Error, All modal & Popup |
+| Rahul | HomePage, All modal & Popup |
+| Dhiraj | Buy GiftCard, GiftCard Individual, Sell GiftCard, All modal & Popup |
+| Tirthak | About, Contact, FAQ, All modal & Popup |
+| Saakshi C | Dashboard, All modal & Popup. | Email Template 
+| Sakshi K | Cart, Checkout, Checkout Success/Failed, All modal & Popup | 
+| Diksha | Login, Register, Reset, Forgot, All modal & Popup |
 
 
 ## Common Project Responsibilities
@@ -42,11 +42,11 @@ QA - Parth/Shailesh<br>
 Diksha: Invoice / Email Templates.
 
 # Figma
-figma copy-version:- https://www.figma.com/design/KW3c8KF4eDnU0QLeK5xrGD/AD575---RS-WD---Seoulpixel.com--Copy-?t=GapnSn1M4VOD0AUX-0
+figma copy-version:- https://www.figma.com/design/DZ9WaeGgyCW0pa24Kml5Rd/AD606---RD-GiftCards---BlueBargainBox.Co--Copy-?node-id=3357-851&p=f&t=Ew2I98T30wiYKbZH-0
 
-live figma :- https://www.figma.com/design/MlPvT8RstNizeAxplYClNt/AD575---RS-WD---Seoulpixel.com?node-id=14543-8353&t=jIiF2a1yCF8D66Hf-0 <br>
+live figma :- https://www.figma.com/design/TjhjAvs6GtwKGfVmv1g2et/AD606---RD-GiftCards---BlueBargainBox.Co?node-id=12567-9780&m=dev<br>
 
-prototype figma:- https://seoulpixel-site.netlify.app/
+prototype figma:- https://ad606-bluebargainbox-site.netlify.app/
 
 
 ## Console
