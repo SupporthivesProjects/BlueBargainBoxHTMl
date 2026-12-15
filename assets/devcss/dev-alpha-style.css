@@ -1,0 +1,18 @@
+.hdr .row {
+    display: flex;
+    gap: 4px;
+    justify-content: center;
+    flex-wrap: unset;
+}
+.hdr .cart {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 6px 0 16px;
+    border-radius: 12px;
+    background: var(--charcoal);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    width: auto;
+}
