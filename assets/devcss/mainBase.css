@@ -182,7 +182,9 @@ section {
   z-index: 1;
 }
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto !important;
+  -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
 }
 html,body{
   overflow-x:hidden;
