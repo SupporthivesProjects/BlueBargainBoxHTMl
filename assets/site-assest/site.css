@@ -443,7 +443,7 @@ p{text-wrap:pretty}
 .acc .q .pm::after{transform:rotate(calc(90deg * var(--bar,1)))}
 .acc .q button:focus-visible{outline:1px solid var(--blue);outline-offset:4px}
 .acc .q .a{height:0;overflow:hidden}
-.acc .q .a p{padding:0 16px 24px;font-size:17px;line-height:1.5;color:var(--grey);max-width:60ch;opacity:var(--ao,0);transform:translateY(calc((1 - var(--ao,0)) * 10px))}
+.acc .q .a p{padding:0 16px 24px;font-size:17px;line-height:1.5;color:var(--grey);max-width:60ch;opacity:1;transform:translateY(calc((1 - var(--ao,0)) * 10px))}
 @media (max-width:1100px){
   .gcp-row{flex-direction:column;padding:40px 0 64px}
   .gcp-stage{width:100%;padding:40px}
