@@ -39,7 +39,7 @@ QA - Parth/Shailesh<br>
 
 # Email Template
 
-Diksha: Invoice / Email Templates.
+Saakshi C: Invoice / Email Templates.
 
 # Figma
 figma copy-version:- https://www.figma.com/design/DZ9WaeGgyCW0pa24Kml5Rd/AD606---RD-GiftCards---BlueBargainBox.Co--Copy-?node-id=3357-851&p=f&t=Ew2I98T30wiYKbZH-0
