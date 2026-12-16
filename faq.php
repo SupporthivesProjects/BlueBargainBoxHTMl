@@ -1,12 +1,12 @@
 <?php include 'includes/header.php'; ?>
 <style>
-  html {
+  /* html {
     scroll-behavior: auto !important;
 }
 
 body {
     overflow-y: auto;
-}
+} */
   </style>
 
 <main class="page">
