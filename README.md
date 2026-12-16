@@ -15,15 +15,15 @@ QA - Parth/Shailesh<br>
 
 # Project Task Allocation
 
-| Team Member | Assigned Pages / Responsibilities | Email Template |
+| Team Member | Assigned Pages / Responsibilities | Email Template | No of Page |
 |---|---|---|
-| Vijay | Header, Footer, Cookie Policy, Error, All modal & Popup |
-| Rahul | HomePage, All modal & Popup |
-| Dhiraj | Buy GiftCard, GiftCard Individual, Sell GiftCard, All modal & Popup |
-| Tirthak | About, Contact, FAQ, All modal & Popup |
+| Vijay | Header, Footer, Cookie Policy, Error, All modal & Popup | 3 |
+| Rahul | HomePage, All modal & Popup | 1 |
+| Dhiraj | Buy GiftCard, GiftCard Individual, Sell GiftCard, All modal & Popup | 3 |
+| Tirthak | About, Contact, FAQ, All modal & Popup | 3 |
 | Saakshi C | Dashboard, All modal & Popup. | Email Template 
-| Sakshi K | Cart, Checkout, Checkout Success/Failed, All modal & Popup | 
-| Diksha | Login, Register, Reset, Forgot, All modal & Popup |
+| Sakshi K | Cart, Checkout, Checkout Success/Failed, All modal & Popup | 3 |
+| Diksha | Login, Register, Reset, Forgot, All modal & Popup | 4 |
 
 
 ## Common Project Responsibilities
