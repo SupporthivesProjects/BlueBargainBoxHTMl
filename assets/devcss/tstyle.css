@@ -5,42 +5,90 @@
 .mobile_nonet {
     display: block;
 }
-.ct-copy {
-    gap: 13px;
+.dif_font1one {
+        font-size: 12px!important;
 }
-.no_bottom_t {
-    padding-bottom: 0px;
+.dif_style_fullt {
+        display: flex!important;
+        flex-direction: row!important;
+align-items: flex-start!important;
+gap: 12px!important;
 }
-.no_margin_bottom {
-    margin-bottom: 0px;
+.different_padding_bottomt {
+    padding-bottom: 0px!important;
 }
-.ct-cols dd {
-     margin-bottom: 0px;
+.btn_dif_widtht {
+    width: fit-content!important;
 }
-.t_shop .beam {
-z-index: -1;
+.no_widtht {
+    max-width: 100%!important;
+}
+.no_left_right_padt {
+    padding-left: 0px!important;
+    padding-right: 0px!important;
 }
 @media only screen and (max-width: 700px) {
-    .mobile_nonet {
-        display: none;
-    }
-
     .desktop_nonet {
         display: block;
     }
 
-    .ct-copy {
-        gap: 6px;
+    .mobile_nonet {
+        display: none;
     }
-    .dif_gap_sexteen {
-        gap: 16px;
+    .new_t_stylefaq {
+        color: var(--brand-blue-on-dark, #8FA3FF);
+
+/* ui/12 mono */
+font-family: "IBM Plex Mono";
+font-size: 12px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+letter-spacing: 0.96px;
     }
-    .phone_contact_paddingt {
-            padding: 81px 0px 64px 0px;
+    .faq-hero .inner {
+            min-height: 550px!important;
+            padding: 120px 24px 24px!important;
+
     }
-    .dif_botom_pad {
-        padding-bottom: 0px;
+    .faqgroup {
+        padding: 40px 24px!important;
+
     }
+    .dif_padt {
+            padding: 40px 24px!important;
+    }
+    .phone_dif_size {
+            font-size: 26px!important;
+
+    }
+    .different_padding_bottomt {
+    padding-bottom: 24px!important;
+}
+.dif_phone_padtt {
+        padding: 32px 48px 40px 48px!important;
+}
+.dif_style_fullt {
+    flex-direction: column!important;
+}
+.btn_dif_widtht {
+    width: 100%!important;
+}
+.dif_gapt {
+    gap: 24px!important;
+}
+.contact-hero .row {
+    gap: 24px!important;
+}
+.contact-hero .form {
+    padding-top: 0px!important;
+}
+.contact-hero {
+    padding: 96px 24px 40px!important;
+}
+.nomargint {
+    margin: 0px!important;
+}
 }
 
 @media only screen and (min-width: 780px) and (max-width:991px) {

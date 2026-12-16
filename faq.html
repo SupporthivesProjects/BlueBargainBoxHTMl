@@ -103,6 +103,7 @@
       </div>
       <div class="ov"></div>
       <div class="inner">
+        <h6 class="desktop_nonet new_t_stylefaq">FAQ</h6>
         <h1 data-r="" class="in" style="transition-delay: 0s;">Questions answered</h1>
         <p class="lead in" data-r="" style="transition-delay: 0.08s;">Buying, selling and your account, all in plain
           words. Anything else, a real person reads it and replies by email.</p>
@@ -318,57 +319,7 @@
 
 
   <script>
-    window.__bbbPage = (site) => {
-      site.buildAccordion(document.getElementById("faq-buying"), [
-        ["How do I pay?",
-          "By credit or debit card on our payment provider’s secure page. We never see your full card number."
-        ],
-        ["How is the card sent?",
-          "By email, to the address you give us, in your name and with your message. Nothing comes in the post, so there’s nothing to lose down the back of the sofa."
-        ],
-        ["Can I buy for more than one person?",
-          "Yes. Add a card for each person to your cart, each with its own name, email and message, and pay for the lot in one go."
-        ],
-        ["Which currencies can I pay in?",
-          "GBP, USD, EUR or AUD. Switch currency at the top of the page and every price follows. Some brands issue their cards in their own currency, and we show that on the card."
-        ],
-        ["Something went wrong with my order",
-          "Write to us from the Contact page with your order number and we’ll sort it. A real person reads every message and replies by email."
-        ]
-      ]);
-      site.buildAccordion(document.getElementById("faq-selling"), [
-        ["Which gift cards can I sell?",
-          "Cards from the brands we stock, in GBP, USD, EUR or AUD, with money left on them and still in date."
-        ],
-        ["How do you work out the offer?",
-          "We look at the brand and the balance on the card, then reply with a figure by email. Nothing moves until you’ve seen it and said yes."
-        ],
-        ["Can I say no to the offer?",
-          "Yes, and nothing happens. The card stays yours, and there’s nothing to cancel."
-        ],
-        ["How do I get paid?",
-          "Once the card checks out, we send your money. We confirm the details with you by email first."
-        ],
-        ["Can I sell more than one card?",
-          "Yes. Send each card as its own request so every one gets its own reply. Your account keeps them all under Sell requests."
-        ]
-      ]);
-      site.buildAccordion(document.getElementById("faq-account"), [
-        ["Do I need an account to buy?", "Yes. It keeps your orders, receipts and sell requests in one place."],
-        ["I’ve forgotten my password",
-          "Pick Forgot password on the sign in page and we email you a link. Follow it, set a new one, and you’re back in."
-        ],
-        ["Can I change my email or address?",
-          "Yes. Open Account details, change what you need and press Update details. Orders already on their way keep the details they were sent with."
-        ],
-        ["Where are my receipts?",
-          "Under Order history in your account. Every order has its receipt next to it, ready to download whenever you need it."
-        ],
-        ["How do I close my account?",
-          "Write to us from the Contact page from the email on the account and we close it for you. Your past receipts stay available until then, so download anything you want to keep first."
-        ]
-      ]);
-    };
+    
     document.addEventListener('DOMContentLoaded', () => {
 
       document.querySelectorAll('.acc').forEach(accordion => {
