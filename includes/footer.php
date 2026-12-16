@@ -221,47 +221,5 @@
             });
             AOS.init();
         </script>
-        <script>
-            (function () {
-                document.querySelector('.fq-list').addEventListener('click', function (e) {
-                    var b = e.target.closest('.fq-q button'); if (!b) return;
-                    var row = b.closest('.fq-row'), open = !row.classList.contains('open');
-                    row.classList.toggle('open', open);
-                    b.setAttribute('aria-expanded', String(open));
-                    setTimeout(function () { if (window.sp && sp.remeasure) sp.remeasure(); }, 520);
-                });
-            })();
-        </script>
-        <script>
-            const munuBtn = document.querySelector(".nav-burger");
-            const clsBtn = document.querySelector(".menu-close");
-            const bodycls = document.querySelector("body");
-            const headerTop = document.getElementById("menu");
-
-            munuBtn.addEventListener("click", function () {
-                this.classList.add("is-active");
-                bodycls.classList.add("menu-open","menu-open");
-                headerTop.classList.add("on");
-            });
-
-            clsBtn.addEventListener("click", function () {
-                munuBtn.classList.remove("is-active");
-                bodycls.classList.remove("menu-open","menu-open");
-                headerTop.classList.remove("on");
-            });
-
-            // for currency 
-            const curBtn = document.querySelector(".cur-btn");
-            const curList = document.querySelector(".cur-div");
-
-            curBtn.addEventListener("click", function () {
-                curList.classList.toggle("on");
-            });
-            document.addEventListener("click", function (event) {
-                if (!curList.contains(event.target) && !curBtn.contains(event.target)) {
-                    curList.classList.remove("on");
-                }
-            });
-        </script>
    </body>
     </html>
