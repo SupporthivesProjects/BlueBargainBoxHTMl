@@ -17,13 +17,13 @@ QA - Parth/Shailesh<br>
 
 | Team Member | Assigned Pages / Responsibilities | Email Template | No of Page |
 |---|---|---|---|
-| Vijay | Header, Footer, Cookie Policy, Error, All modal & Popup | 3 |
-| Rahul | HomePage, All modal & Popup | 1 |
-| Dhiraj | Buy GiftCard, GiftCard Individual, Sell GiftCard, All modal & Popup | 3 |
-| Tirthak | About, Contact, FAQ, All modal & Popup | 3 |
-| Saakshi C | Dashboard, All modal & Popup. | Email Template 
-| Sakshi K | Cart, Checkout, Checkout Success/Failed, All modal & Popup | 3 |
-| Diksha | Login, Register, Reset, Forgot, All modal & Popup | 4 |
+| Vijay | Header, Footer, Cookie Policy, Error, All modal & Popup |  | 3 |
+| Rahul | HomePage, All modal & Popup |  | 1 |
+| Dhiraj | Buy GiftCard, GiftCard Individual, Sell GiftCard, All modal & Popup | | 3 |
+| Tirthak | About, Contact, FAQ, All modal & Popup |  | 3 |
+| Saakshi C | Dashboard, All modal & Popup. | Email Template |  3 |
+| Sakshi K | Cart, Checkout, Checkout Success/Failed, All modal & Popup |  | 3 |
+| Diksha | Login, Register, Reset, Forgot, All modal & Popup |  | 4 |
 
 
 ## Common Project Responsibilities
