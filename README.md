@@ -16,7 +16,7 @@ QA - Parth/Shailesh<br>
 # Project Task Allocation
 
 | Team Member | Assigned Pages / Responsibilities | Email Template | No of Page |
-|---|---|---|
+|---|---|---|---|
 | Vijay | Header, Footer, Cookie Policy, Error, All modal & Popup | 3 |
 | Rahul | HomePage, All modal & Popup | 1 |
 | Dhiraj | Buy GiftCard, GiftCard Individual, Sell GiftCard, All modal & Popup | 3 |
