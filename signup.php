@@ -2,14 +2,14 @@
 
 <main class="page auth">
   <div class="visual">
-    <img src="assets/img/auth-visual.png" alt="A woman on a sofa ordering a gift card on her laptop" width="1600" height="2400">
+    <img src="assets/img/signup-hero.png" alt="A woman on a sofa ordering a gift card on her laptop" width="1600" height="2400">
   </div>
   <div class="panel">
     <form class="form" id="su-form" novalidate>
       <p class="mono kicker" data-r>Create an account</p>
       <h1 data-r>Make it yours</h1>
       <p class="sub" data-r>Keep your orders, your sent cards and any cards you sell in one place, with every receipt there when you need it.</p>
-      <div class="frow" data-r>
+      <div class="frow frow1" data-r>
         <div class="field">
           <div class="box">
             <div class="copy">
@@ -38,7 +38,7 @@
         </div>
         <p class="msg">Check this and try again.</p>
       </div>
-      <div class="frow" data-r>
+      <div class="frow frow1" data-r>
         <div class="field">
           <div class="box">
             <div class="copy">
@@ -83,7 +83,7 @@
             <path d="M2 6.2l2.6 2.6L10 3.4" />
           </svg>
         </span>
-        <span>I agree to the <a href="terms.html" style="text-decoration:underline;text-underline-offset:3px">Terms</a> and the <a href="privacy.html" style="text-decoration:underline;text-underline-offset:3px">Privacy policy</a>
+        <span class="agree">I agree to the <a href="terms.html" style="text-decoration:underline;text-underline-offset:3px">Terms</a> and the <a href="privacy.html" style="text-decoration:underline;text-underline-offset:3px">Privacy policy</a>
         </span>
       </label>
       <button class="btn black" type="submit" data-r>Create account</button>
