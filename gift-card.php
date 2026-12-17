@@ -1,16 +1,21 @@
 <?php include 'includes/header.php'; ?>
+
+<style>
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  body {
+    overflow-y: auto;
+  }
+</style>
+
 <main class="page">
   <section class="gcp-hero">
     <div class="gcp-row">
       <div class="gcp-stage in" data-r="" style="transition-delay: 0s;">
-        <div class="gc logo drop" id="big-card" style="--bg: #232f3e; --ink: #fff;">
-          <i class="edge"></i>
-          <span class="lg img">
-            <img src="assets/img/amazon-wordmark.png" alt="" width="120" height="36" loading="lazy" data-ld="1" class="ldimg on">
-          </span>
-          <span class="k">Gift card</span>
-          <span class="by">bluebargainbox</span>
-        </div>
+                        <img src="./assets/img/amazon_gc.png" alt="" class="gift_card_max">
+
       </div>
       <div class="gcp-copy">
         <p class="mono crumb in" data-r="" id="crumb" style="transition-delay: 0s;">
@@ -21,15 +26,17 @@
           <span>AMAZON</span>
         </p>
         <h1 class="h1 in" data-r="" id="brand-title" style="transition-delay: 0.08s;">Amazon gift cards</h1>
-        <p class="lead in" data-r="" id="brand-lead" style="transition-delay: 0.16s;">Good for almost anything at Amazon. You pay less than the card is worth.</p>
+        <p class="lead in" data-r="" id="brand-lead" style="transition-delay: 0.16s;">Good for almost anything at
+          Amazon. You pay less than the card is worth.</p>
         <div class="gcp-pair in" data-r="" style="transition-delay: 0.24s;">
           <div class="gcp-group">
             <p class="mono">Who is it for</p>
-            <div class="gcp-opts" id="who" role="group" aria-label="Who is it for">
-              <button type="button" class="opt-chip on" data-who="gift">
+            <div class="gcp-opts" id="who" role="radiogroup">
+              <button type="button" class="opt-chip" data-who="gift" role="radio" aria-checked="false">
                 <span class="l">A gift for someone else</span>
               </button>
-              <button type="button" class="opt-chip" data-who="me">
+
+              <button type="button" class="opt-chip on" data-who="me" role="radio" aria-checked="true">
                 <span class="l">For me</span>
               </button>
             </div>
@@ -104,7 +111,8 @@
             <div class="box">
               <div class="copy" style="align-self:stretch">
                 <label for="to-msg">Your message</label>
-                <textarea id="to-msg" rows="3" placeholder="Happy birthday, Tom. Treat yourself to something nice."></textarea>
+                <textarea id="to-msg" rows="3"
+                  placeholder="Happy birthday, Tom. Treat yourself to something nice."></textarea>
               </div>
             </div>
           </div>
@@ -138,12 +146,8 @@
       <a class="bcard" href="gift-card.html?brand=BB012">
         <span class="art">
           <span class="off">Up to 14% off</span>
-          <span class="gc logo" style="--bg: #d42114; --ink: #fff;">
-            <i class="edge"></i>
-            <span class="lg word" style="font-weight: 700; font-style: italic;">Argos</span>
-            <span class="k">Gift card</span>
-            <span class="by">bluebargainbox</span>
-          </span>
+                          <img src="./assets/img/amazon_gc.png" alt="" class="gift_card">
+
         </span>
         <span class="head">
           <span>
@@ -163,12 +167,8 @@
       <a class="bcard" href="gift-card.html?brand=BB021">
         <span class="art">
           <span class="off">Up to 20% off</span>
-          <span class="gc logo" style="--bg: #15241c; --ink: #eef0ea;">
-            <i class="edge"></i>
-            <span class="lg word">Belk</span>
-            <span class="k">Gift card</span>
-            <span class="by">bluebargainbox</span>
-          </span>
+                          <img src="./assets/img/amazon_gc.png" alt="" class="gift_card">
+
         </span>
         <span class="head">
           <span>
@@ -241,7 +241,8 @@
   <section class="qa">
     <div class="intro">
       <h2 class="h2 in" data-r="" style="transition-delay: 0s;">Got questions?</h2>
-      <p data-r="" style="transition-delay: 0.08s;" class="in">Anything you want to know before it goes out. Still stuck? A real person is one message away.</p>
+      <p data-r="" style="transition-delay: 0.08s;" class="in">Anything you want to know before it goes out. Still
+        stuck? A real person is one message away.</p>
       <a class="btn gl in" href="contact.html" data-r="" style="transition-delay: 0.16s;">Contact us</a>
     </div>
     <div class="acc in" id="brand-qa" data-r="" style="transition-delay: 0s;">
@@ -252,7 +253,8 @@
         </button>
         <div class="a" id="brand-qa-a0" role="region" style="height: auto;">
           <div>
-            <p style="--ao: 1.000;">A code, sent by email. They enter it at Amazon’s checkout, or add it to their Amazon balance and spend it whenever they like.</p>
+            <p style="--ao: 1.000;">A code, sent by email. They enter it at Amazon’s checkout, or add it to their Amazon
+              balance and spend it whenever they like.</p>
           </div>
         </div>
       </div>
@@ -274,7 +276,8 @@
         </button>
         <div class="a" id="brand-qa-a2" role="region" style="height: 0px;">
           <div>
-            <p style="--ao: 0.000;">Yes. Choose For me and it lands in your inbox, ready to pass on however you like.</p>
+            <p style="--ao: 0.000;">Yes. Choose For me and it lands in your inbox, ready to pass on however you like.
+            </p>
           </div>
         </div>
       </div>
@@ -285,7 +288,8 @@
         </button>
         <div class="a" id="brand-qa-a3" role="region" style="height: 0px;">
           <div>
-            <p style="--ao: 0.000;">Write to us from the Contact page straight away, with your order number, and we do what we can before it goes out.</p>
+            <p style="--ao: 0.000;">Write to us from the Contact page straight away, with your order number, and we do
+              what we can before it goes out.</p>
           </div>
         </div>
       </div>
@@ -296,11 +300,231 @@
         </button>
         <div class="a" id="brand-qa-a4" role="region" style="height: 0px;">
           <div>
-            <p style="--ao: 0.000;">Amazon’s own terms set that, not us. The card email carries the brand’s conditions, so everything they need is in one place.</p>
+            <p style="--ao: 0.000;">Amazon’s own terms set that, not us. The card email carries the brand’s conditions,
+              so everything they need is in one place.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
+
+  
+  <section class="foot new_low_bg">
+   <div class="band">
+    <div class="media" aria-hidden="true"><video data-film="" muted="" loop="" playsinline="" preload="metadata" poster="assets/img/cta-card.jpg" class="ldimg on"><source src="assets/film/cta-card.mp4" type="video/mp4"></video></div>
+    <div class="cta">
+      <h2 class="h2 in" data-r="" style="transition-delay: 0s;">Holding a card you’ll never use?</h2>
+      <p class="lead in" data-r="" style="transition-delay: 0.08s;">Turn it into cash instead. Name the brand and the balance, and our offer lands in your inbox.</p>
+      <div class="row in" data-r="" style="transition-delay: 0.16s;"><a class="btn white" href="/sell">Sell a gift card</a></div>
+    </div>
+  </div>
+  </section>
+
 </main>
 <?php include 'includes/footer.php'; ?>
+
+
+<!-- CHIP CHNAGES  -->
+<script>
+
+  (function () {
+    "use strict";
+
+    function initGiftCardToggle() {
+      const whoGroup = document.querySelector("#who");
+      const currencyGroup = document.querySelector("#currencies");
+      const amountGroup = document.querySelector("#amounts");
+      const recipient = document.querySelector("#recipient");
+
+      // RADIO BUTTON GROUP HANDLER
+      function initRadioGroup(group, selector, callback) {
+        if (!group || group.dataset.radioInit) return;
+
+        group.dataset.radioInit = "1";
+
+        group.addEventListener("click", function (e) {
+          const button = e.target.closest(selector);
+
+          if (!button || !group.contains(button)) return;
+
+          // Update active button
+          group.querySelectorAll(selector).forEach(item => {
+            const active = item === button;
+
+            item.classList.toggle("on", active);
+            item.setAttribute("aria-checked", String(active));
+          });
+
+          // Return selected value
+          if (callback) callback(button);
+        });
+
+        // Set initial radio state
+        group.querySelectorAll(selector).forEach(button => {
+          button.setAttribute(
+            "aria-checked",
+            String(button.classList.contains("on"))
+          );
+        });
+      }
+
+      // WHO IS IT FOR
+      initRadioGroup(whoGroup, "[data-who]", function (button) {
+        const isGift = button.dataset.who === "gift";
+
+        if (recipient) {
+          recipient.hidden = !isGift;
+        }
+      });
+
+      // CARD CURRENCY - VISUAL SELECTION ONLY
+      initRadioGroup(currencyGroup, "[data-c]");
+
+      // AMOUNT - VISUAL SELECTION ONLY
+      initRadioGroup(amountGroup, "[data-code]");
+
+      // Set initial recipient visibility
+      if (whoGroup && recipient) {
+        const selected = whoGroup.querySelector(".opt-chip.on[data-who]");
+        recipient.hidden = !selected || selected.dataset.who !== "gift";
+      }
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initGiftCardToggle);
+    } else {
+      initGiftCardToggle();
+    }
+  })();
+
+</script>
+
+<!-- FAQ Working -->
+
+<script>
+
+(function () {
+  "use strict";
+
+  function initBrandFAQ() {
+    const accordion = document.querySelector("#brand-qa");
+
+    if (!accordion || accordion.dataset.faqInit) return;
+
+    accordion.dataset.faqInit = "1";
+
+    const items = [...accordion.querySelectorAll(".q")];
+
+    function closeItem(item) {
+      const button = item.querySelector("button");
+      const answer = item.querySelector(".a");
+      const paragraph = answer?.querySelector("p");
+
+      if (!button || !answer) return;
+
+      item.classList.remove("open");
+      button.setAttribute("aria-expanded", "false");
+
+      // Animate current height to zero
+      answer.style.height = answer.scrollHeight + "px";
+
+      requestAnimationFrame(() => {
+        answer.style.height = "0px";
+      });
+
+      if (paragraph) {
+        paragraph.style.setProperty("--ao", "0");
+      }
+
+      const icon = item.querySelector(".pm");
+
+      if (icon) {
+        icon.style.setProperty("--rot", "0deg");
+        icon.style.setProperty("--bar", "1");
+      }
+    }
+
+    function openItem(item) {
+      const button = item.querySelector("button");
+      const answer = item.querySelector(".a");
+      const paragraph = answer?.querySelector("p");
+
+      if (!button || !answer) return;
+
+      item.classList.add("open");
+      button.setAttribute("aria-expanded", "true");
+
+      answer.style.height = answer.scrollHeight + "px";
+
+      if (paragraph) {
+        paragraph.style.setProperty("--ao", "1");
+      }
+
+      const icon = item.querySelector(".pm");
+
+      if (icon) {
+        icon.style.setProperty("--rot", "180deg");
+        icon.style.setProperty("--bar", "0");
+      }
+
+      // Allow height to become auto after animation
+      answer.addEventListener("transitionend", function handler(e) {
+        if (e.propertyName !== "height") return;
+
+        answer.removeEventListener("transitionend", handler);
+
+        if (item.classList.contains("open")) {
+          answer.style.height = "auto";
+        }
+      });
+    }
+
+    // Set initial state
+    items.forEach(item => {
+      const button = item.querySelector("button");
+      const answer = item.querySelector(".a");
+
+      if (!button || !answer) return;
+
+      if (item.classList.contains("open")) {
+        button.setAttribute("aria-expanded", "true");
+        answer.style.height = "auto";
+      } else {
+        button.setAttribute("aria-expanded", "false");
+        answer.style.height = "0px";
+      }
+    });
+
+    // Handle clicks
+    accordion.addEventListener("click", function (e) {
+      const button = e.target.closest(".q > button");
+
+      if (!button) return;
+
+      const currentItem = button.closest(".q");
+      const isOpen = currentItem.classList.contains("open");
+
+      // Close all other questions
+      items.forEach(item => {
+        if (item !== currentItem && item.classList.contains("open")) {
+          closeItem(item);
+        }
+      });
+
+      // Toggle selected question
+      if (isOpen) {
+        closeItem(currentItem);
+      } else {
+        openItem(currentItem);
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initBrandFAQ);
+  } else {
+    initBrandFAQ();
+  }
+})();
+
+</script>
