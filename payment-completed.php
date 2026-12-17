@@ -1,8 +1,10 @@
 <?php include 'includes/header.php'; ?>
+
 <main class="page">
 <section class="hero h460">
-  <div class="bg ldimg on" style="background-image:url(assets/img/hero-payment.png);background-position:center 30%"></div>
-  <div class="ov"></div>
+  <div class="bg desk_none_sk" style="background-image:url(assets/img/hero-payment.png);background-position:center 30%"></div>
+  <div class="bg mobile_none_sk" style="background-image:url(assets/img/checkout_s_hero_ph.png);background-position:center 30%"></div>
+  <div class="ov check_ov_mo"></div>
   <div class="inner">
     <p class="mono kick in" data-r="" style="transition-delay: 0s;">Secure checkout</p>
     <h1 data-r="" style="transition-delay: 0.08s;" class="in">Order confirmed</h1>
@@ -27,4 +29,5 @@
   </div>
 </section>
 </main>
+
 <?php include 'includes/footer.php'; ?>
