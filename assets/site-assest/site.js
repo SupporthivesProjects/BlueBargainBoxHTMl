@@ -578,9 +578,26 @@
     ov.classList.remove("show");
   }
   function initPopups() {
+    document.querySelectorAll("[data-pop]").forEach((trigger) => {
+      trigger.addEventListener("click", (e) => {
+        e.preventDefault();
+        openPopup(trigger.dataset.pop);
+      });
+    });
     document.querySelectorAll(".pop-ov").forEach((ov) => {
       ov.addEventListener("click", (e) => { if (e.target === ov && ov.dataset.lock == null) closePopup(ov); });
+      ov.querySelectorAll("[data-close]").forEach((trigger) => {
+        trigger.addEventListener("click", () => closePopup(ov));
+      });
     });
+    const forgotPopup = document.getElementById("forgot");
+    const sendReset = document.getElementById("fp-send");
+    if (forgotPopup && sendReset) {
+      sendReset.addEventListener("click", () => {
+        closePopup(forgotPopup);
+        openPopup("reset-sent");
+      });
+    }
     addEventListener("keydown", (e) => {
       if (e.key === "Escape") document.querySelectorAll(".pop-ov.show").forEach((ov) => { if (ov.dataset.lock == null) closePopup(ov); });
     });

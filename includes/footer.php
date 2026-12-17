@@ -185,10 +185,12 @@
         <script>
             window.__bbbPage = () => {
                 const jump = document.getElementById("jump");
-                jump.addEventListener("change", () => {
-                    const target = jump.value && document.getElementById(jump.value);
-                    if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
-                });
+                if (jump) {
+                    jump.addEventListener("change", () => {
+                        const target = jump.value && document.getElementById(jump.value);
+                        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+                    });
+                }
             };
         </script>    
         <script>
@@ -223,7 +225,9 @@
         </script>
         <script>
             (function () {
-                document.querySelector('.fq-list').addEventListener('click', function (e) {
+                const faqList = document.querySelector('.fq-list');
+                if (!faqList) return;
+                faqList.addEventListener('click', function (e) {
                     var b = e.target.closest('.fq-q button'); if (!b) return;
                     var row = b.closest('.fq-row'), open = !row.classList.contains('open');
                     row.classList.toggle('open', open);
@@ -238,30 +242,34 @@
             const bodycls = document.querySelector("body");
             const headerTop = document.getElementById("menu");
 
-            munuBtn.addEventListener("click", function () {
-                this.classList.add("is-active");
-                bodycls.classList.add("menu-open","menu-open");
-                headerTop.classList.add("on");
-            });
+            if (munuBtn && clsBtn && bodycls && headerTop) {
+                munuBtn.addEventListener("click", function () {
+                    this.classList.add("is-active");
+                    bodycls.classList.add("menu-open","menu-open");
+                    headerTop.classList.add("on");
+                });
 
-            clsBtn.addEventListener("click", function () {
-                munuBtn.classList.remove("is-active");
-                bodycls.classList.remove("menu-open","menu-open");
-                headerTop.classList.remove("on");
-            });
+                clsBtn.addEventListener("click", function () {
+                    munuBtn.classList.remove("is-active");
+                    bodycls.classList.remove("menu-open","menu-open");
+                    headerTop.classList.remove("on");
+                });
+            }
 
             // for currency 
             const curBtn = document.querySelector(".cur-btn");
             const curList = document.querySelector(".cur-div");
 
-            curBtn.addEventListener("click", function () {
-                curList.classList.toggle("on");
-            });
-            document.addEventListener("click", function (event) {
-                if (!curList.contains(event.target) && !curBtn.contains(event.target)) {
-                    curList.classList.remove("on");
-                }
-            });
+            if (curBtn && curList) {
+                curBtn.addEventListener("click", function () {
+                    curList.classList.toggle("on");
+                });
+                document.addEventListener("click", function (event) {
+                    if (!curList.contains(event.target) && !curBtn.contains(event.target)) {
+                        curList.classList.remove("on");
+                    }
+                });
+            }
         </script>
    </body>
     </html>
