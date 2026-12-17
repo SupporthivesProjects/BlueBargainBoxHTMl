@@ -1,4 +1,5 @@
 <?php include 'includes/header.php'; ?>
+
 <main class="page">
   <section class="hero h460">
     <div class="bg ldimg on" style="background-image:url(assets/img/hero-checkout.png)"></div>
@@ -245,4 +246,5 @@
     </aside>
   </section>
 </main>
+
 <?php include 'includes/footer.php'; ?>
