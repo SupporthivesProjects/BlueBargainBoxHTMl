@@ -1,13 +1,13 @@
 <?php include 'includes/header.php'; ?>
 <main class="page">
-  <section class="ac-hero">
-    <div class="row">
+  <section class="ac-hero pb-32">
+    <div class="row flex-rev-mb">
       <div class="copy">
         <p class="mono in" data-r="" style="transition-delay: 0s;">My account</p>
-        <h1 class="h1 in" data-r="" style="transition-delay: 0.08s;">Hello, John</h1>
+        <h1 class="h1 in dashboard-h1" data-r="" style="transition-delay: 0.08s;">Hello, John</h1>
       </div>
       <div class="photo in" data-r="" style="transition-delay: 0s;">
-        <img src="assets/img/account-hero-details.png" alt="A woman at home ordering on her laptop" width="1600" height="2206" data-ld="1" class="ldimg on">
+        <img src="assets/img/account-hero-details.png" alt="A woman at home ordering on her laptop" width="1600" height="2206" data-ld="1" class="ldimg on br-24px">
       </div>
     </div>
   </section>
@@ -47,7 +47,7 @@
       <div class="sec in" data-r="" style="transition-delay: 0s;">
         <div class="shead">
           <div>
-            <h2>Your details</h2>
+            <h2 class="ad-black">Your details</h2>
             <p class="sub">Used for receipts and so we can reach you about a sell request.</p>
           </div>
         </div>
@@ -173,7 +173,7 @@
       <div class="sec" data-r="" style="transition-delay: 0.16s;">
         <div class="shead">
           <div>
-            <h2>Password</h2>
+            <h2 class="ad-black">Password</h2>
             <p class="sub">Leave blank to keep your current one.</p>
           </div>
         </div>

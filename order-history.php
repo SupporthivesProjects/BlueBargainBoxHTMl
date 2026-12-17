@@ -1,17 +1,17 @@
 <?php include 'includes/header.php'; ?>
 <main class="page">
-  <section class="ac-hero">
-    <div class="row">
+  <section class="ac-hero pb-32">
+    <div class="row flex-rev-mb">
       <div class="copy">
         <p class="mono in" data-r="" style="transition-delay: 0s;">My account</p>
-        <h1 class="h1 in" data-r="" style="transition-delay: 0.08s;">Hello, John</h1>
+        <h1 class="h1 in dashboard-h1" data-r="" style="transition-delay: 0.08s;">Hello, John</h1>
       </div>
       <div class="photo in" data-r="" style="transition-delay: 0s;">
-        <img src="assets/img/account-hero-orders.png" alt="Two friends laughing with shopping bags" width="2400" height="1350" data-ld="1" class="ldimg on">
+        <img src="assets/img/account-hero-orders.png" alt="Two friends laughing with shopping bags" width="2400" height="1350" data-ld="1" class="ldimg on br-24px">
       </div>
     </div>
   </section>
-  <section class="account">
+  <section class="account account-mb">
     <nav class="acnav" aria-label="Account">
       <a href="/account-details">
         <img src="assets/img/icon-user.svg" alt="" width="20" height="20">Account details </a>
@@ -44,15 +44,15 @@
       </div>
     </div>
     <div class="content">
-      <div class="shead" data-r="" style="transition-delay: 0s;">
+      <div class="shead shead-mb" data-r="" style="transition-delay: 0s;">
         <div>
-          <h2>Order history</h2>
+          <h2 class="ad-black">Order history</h2>
           <p class="sub">Every card you’ve bought and when.</p>
         </div>
         <p class="mono" id="oh-count">SHOWING 6 OF 6 ORDERS</p>
       </div>
-      <div class="table" id="oh-table" data-r="" style="transition-delay: 0.08s;">
-        <div class="tr head">
+      <div class="table mb-0px" id="oh-table" data-r="" style="transition-delay: 0.08s;">
+        <div class="tr head d-none d-md-block">
           <span class="c-id">Order</span>
           <span class="c-date">Date</span>
           <span class="c-main">Cards</span>
